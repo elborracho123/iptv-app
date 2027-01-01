@@ -1,4 +1,4 @@
-# IPTV Player for Android TV
+#  IPTV Player for Android TV
 
 A lightweight, open-source IPTV player for Android TV 10+, built natively in
 Kotlin with Compose for TV and Media3/ExoPlayer. Plays live channels, movies
